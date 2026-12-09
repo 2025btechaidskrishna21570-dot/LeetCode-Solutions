@@ -12,4 +12,9 @@ My daily LeetCode problem-solving journey
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
+| [1672-richest-customer-wealth](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1672-richest-customer-wealth](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 <!---LeetCode Topics End-->
