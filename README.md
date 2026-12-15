@@ -17,4 +17,12 @@ My daily LeetCode problem-solving journey
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1672-richest-customer-wealth](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0191-number-of-1-bits](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/0191-number-of-1-bits/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0191-number-of-1-bits](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/0191-number-of-1-bits/) | Easy |
 <!---LeetCode Topics End-->
