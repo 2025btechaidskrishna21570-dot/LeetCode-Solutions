@@ -7,11 +7,13 @@ My daily LeetCode problem-solving journey
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
+| [1588-sum-of-all-odd-length-subarrays](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
+| [1588-sum-of-all-odd-length-subarrays](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -25,4 +27,8 @@ My daily LeetCode problem-solving journey
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0191-number-of-1-bits](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/0191-number-of-1-bits/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1588-sum-of-all-odd-length-subarrays](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 <!---LeetCode Topics End-->
