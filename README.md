@@ -6,12 +6,14 @@ My daily LeetCode problem-solving journey
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0066-plus-one](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/0066-plus-one/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0066-plus-one](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/0066-plus-one/) | Easy |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
