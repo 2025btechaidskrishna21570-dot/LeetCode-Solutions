@@ -9,6 +9,7 @@ My daily LeetCode problem-solving journey
 | [0066-plus-one](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/0066-plus-one/) | Easy |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1281-subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
+| [2413-smallest-even-multiple](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2469-convert-the-temperature](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/2469-convert-the-temperature/) | Easy |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/2520-count-the-digits-that-divide-a-number/) | Easy |
 ## Array
@@ -44,4 +45,8 @@ My daily LeetCode problem-solving journey
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2413-smallest-even-multiple](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/2413-smallest-even-multiple/) | Easy |
 <!---LeetCode Topics End-->
