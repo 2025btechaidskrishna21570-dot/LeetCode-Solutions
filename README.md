@@ -19,6 +19,7 @@ My daily LeetCode problem-solving journey
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
+| [1920-build-array-from-permutation](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1920-build-array-from-permutation/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -44,6 +45,7 @@ My daily LeetCode problem-solving journey
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1920-build-array-from-permutation](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1920-build-array-from-permutation/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
