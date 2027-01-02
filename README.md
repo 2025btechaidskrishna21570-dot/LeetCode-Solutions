@@ -17,6 +17,7 @@ My daily LeetCode problem-solving journey
 | ------- | ------- |
 | [0066-plus-one](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/0066-plus-one/) | Easy |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1299-replace-elements-with-greatest-element-on-right-side/) | Easy |
+| [1470-shuffle-the-array](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1470-shuffle-the-array/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/2025btechaidskrishna21570-dot/LeetCode-Solutions/tree/main/1920-build-array-from-permutation/) | Easy |
